@@ -14,6 +14,8 @@
 
 Senior software engineer with 7+ years across healthcare, HR tech and enterprise platforms, mostly on **.NET Core, Angular, Azure and microservices**. I like platform work: scaling services, automating manual workflows and making production failures easier to find. Outside work I founded and built **Vatsalya Circle**, a family elder-care app live on Google Play in five countries.
 
+I came into software from a **B.Com (Honours) and a BPO job, with no computer degree**: a software engineering diploma, self-taught .NET and Angular, and a three-month internship that became my first job. [Read the full story and timeline](https://shubhamshaw.dev/blog/commerce-to-senior-engineer.html).
+
 Open to **Senior / Lead engineer** roles and select freelance work in full-stack, cloud architecture and system design.
 
 ### Experience
